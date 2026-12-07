@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 
@@ -28,7 +28,7 @@
       <a href="#slaides">slAIdes</a>
       <a href="#easyplotter">EasyPlotter</a>
       <a href="#tailrace">Tailrace</a>
-      <a href="#news">News</a>
+      <a href="news.html">News &amp; events</a>
       <a href="#writing">Writing</a>
       <a href="#team">Team</a>
       <a class="btn solid" href="https://slaides.app" target="_blank" rel="noopener">Try slAIdes</a>
@@ -182,33 +182,26 @@
 
   <section id="news">
     <div class="wrap">
-      <div class="intro reveal">
-        <span class="label">News · December 2026</span>
+      <div class="section-row reveal">
         <div>
-          <h2>Norrsken Fixathon: <em>building Tailrace.</em></h2>
-          <p class="lead">At the Norrsken Fixathon in Stockholm we took the energy track's hydrokinetic challenge from SeaPattern: which existing hydropower tailwaters could host a river turbine? We built Tailrace on our own tools: the hydraulic model and agents behind it, EasyPlotter's assistant to build the analysis live, and slAIdes for the pitch.</p>
+          <span class="label">News &amp; events</span>
+          <h2 style="margin-top:18px">Latest from <em>Mama's Brain.</em></h2>
         </div>
+        <a class="btn" href="news.html">All news &amp; events <span class="arr">→</span></a>
       </div>
-      <div class="news-grid reveal">
-        <figure class="photo"><img src="assets/mb/norrsken-team.jpg" alt="The Mama's Brain team at the Norrsken Fixathon in Stockholm" loading="lazy" width="1100" height="1100"><figcaption>The team at Norrsken House, Stockholm.</figcaption></figure>
-        <div class="news-text">
-          <h3>What we showed</h3>
-          <ul class="results">
-            <li><b>107</b> Swedish plants through the first screen; <b>30</b> through the hydraulic model.</li>
-            <li><b>7</b> uncertain from open data alone, <b>22</b> ruled out from the desk, <b>0</b> confirmed: we say what the data cannot settle.</li>
-            <li>For each uncertain site, the one field measurement that removes the most uncertainty: mostly a day of echo sounding.</li>
-            <li>A research agent found the regulated water levels for Olidan in a public lock permit; a verifier checked the claim before it entered the ledger. Olidan moved from 8 % to uncertain, the <b>8th</b> site worth a field day.</li>
-          </ul>
-          <h3 style="margin-top:22px">The demo</h3>
-          <p>One plain-language message to EasyPlotter's assistant builds the screening as editable nodes: a map of every plant, the ranking, and a deep dive into the top site.</p>
-        </div>
-      </div>
-      <div class="video reveal">
-        <iframe src="https://drive.google.com/file/d/11sZGtdTK2Ift2dwfcmHhi0KCzdlVR8z_/preview" title="Tailrace demo video from the Norrsken Fixathon" allow="autoplay; fullscreen" loading="lazy"></iframe>
-      </div>
-      <div class="shots two reveal">
-        <figure><img src="assets/mb/tailrace-map.jpg" alt="Map of the 30 Swedish sites run through the hydraulic model, coloured by P(suitable)" loading="lazy" width="1018" height="1400"><figcaption><b>The map.</b> 30 sites through the hydraulic model, coloured by P(suitable).</figcaption></figure>
-        <figure><img src="assets/mb/tailrace-ranking.jpg" alt="Ranking of the 30 sites by P(suitable) with the measurement to take first" loading="lazy" width="1400" height="1090"><figcaption><b>Which sites to measure first.</b> Open data only; the next measurement for each uncertain site.</figcaption></figure>
+      <div class="cards reveal">
+        <a class="card" href="news/norrsken-fixathon-2026.html">
+          <img src="assets/mb/norrsken-team.jpg" alt="The team at the Norrsken Fixathon" loading="lazy" width="1100" height="1100">
+          <div class="card-body"><div class="meta"><span class="type event">Event</span><time datetime="2026-12-05">5 Dec 2026</time></div><h3>Norrsken Fixathon: building Tailrace</h3><p>107 plants screened, 8 worth a field day, and the demo.</p></div>
+        </a>
+        <a class="card" href="https://mamasbrain8.substack.com/p/saturns-children-why-security-and" target="_blank" rel="noopener">
+          <div class="noimg" aria-hidden="true">Essay</div>
+          <div class="card-body"><div class="meta"><span class="type writing">Writing</span><time datetime="2026-11">Nov 2026</time></div><h3>Saturn's Children: why security and local models are the key</h3><p>The remora, the octopus and Metis.</p></div>
+        </a>
+        <a class="card" href="https://mamasbrain8.substack.com/p/vision-mission-and-values" target="_blank" rel="noopener">
+          <div class="noimg" aria-hidden="true">Essay</div>
+          <div class="card-body"><div class="meta"><span class="type writing">Writing</span><time datetime="2026-10">Oct 2026</time></div><h3>Vision, mission and values</h3><p>Coherent and sustainable workflows that mix machines and humans.</p></div>
+        </a>
       </div>
     </div>
   </section>
@@ -285,6 +278,6 @@
   </div>
 </footer>
 
-<script src="site.js?v=2" defer></script>
+<script src="site.js?v=3" defer></script>
 </body>
 </html>

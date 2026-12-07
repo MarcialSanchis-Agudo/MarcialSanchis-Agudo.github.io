@@ -110,3 +110,18 @@
   }
   var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { size(); draw(); }, 150); });
 })();
+
+/* News & events: filter the feed by type */
+(function () {
+  var feed = document.getElementById('feed');
+  if (!feed) return;
+  var chips = document.querySelectorAll('.filters .chip'), empty = document.getElementById('empty');
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      var f = chip.dataset.filter, shown = 0;
+      chips.forEach(function (c) { var on = c === chip; c.classList.toggle('on', on); c.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+      feed.querySelectorAll('.entry').forEach(function (e) { var show = f === 'all' || e.dataset.type === f; e.hidden = !show; if (show) shown++; });
+      if (empty) empty.hidden = shown > 0;
+    });
+  });
+})();

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>News & events · Mama's Brain</title>
+<meta name="description" content="Events, hackathons, releases and writing from Mama's Brain.">
+<meta property="og:title" content="News & events · Mama's Brain">
+<meta property="og:description" content="Events, hackathons, releases and writing from Mama's Brain.">
+<meta name="theme-color" content="#09080B">
+<link rel="icon" href="assets/mb/mama-s-brain-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Mama's Brain home"><img src="assets/mb/mama-s-brain-wordmark.svg" alt="Mama's Brain" width="71" height="36"></a>
+    <nav id="nav" aria-label="Sections">
+      <a href="index.html#thesis">Thesis</a>
+      <a href="index.html#slaides">slAIdes</a>
+      <a href="index.html#easyplotter">EasyPlotter</a>
+      <a href="index.html#tailrace">Tailrace</a>
+      <a href="news.html" aria-current="page">News &amp; events</a>
+      <a href="index.html#team">Team</a>
+      <a class="btn solid" href="https://slaides.app" target="_blank" rel="noopener">Try slAIdes</a>
+    </nav>
+    <button class="burger" aria-label="Menu" aria-controls="nav" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="wrap">
+      <span class="label">News &amp; events</span>
+      <h1 class="page-title">What we are doing, <em>in the open.</em></h1>
+      <p class="lead">Hackathons, events, releases and writing. Newest first.</p>
+      <div class="filters" role="group" aria-label="Filter by type">
+        <button class="chip on" data-filter="all" aria-pressed="true">All</button>
+        <button class="chip" data-filter="event" aria-pressed="false">Events</button>
+        <button class="chip" data-filter="release" aria-pressed="false">Releases</button>
+        <button class="chip" data-filter="writing" aria-pressed="false">Writing</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="feed-wrap">
+    <div class="wrap">
+      <!--
+        To add an entry: copy one <a class="entry"> block, put the newest at the top,
+        set data-type to event | release | writing, and for a full post copy
+        news/norrsken-fixathon-2026.html as a template.
+      -->
+      <div class="feed" id="feed">
+        <a class="entry" data-type="event" href="news/norrsken-fixathon-2026.html">
+          <img src="assets/mb/norrsken-team.jpg" alt="" loading="lazy" width="1100" height="1100">
+          <div>
+            <div class="meta"><span class="type event">Event · Hackathon</span><time datetime="2026-12-05">5 Dec 2026</time><span>Norrsken House, Stockholm</span></div>
+            <h2>Norrsken Fixathon: building Tailrace</h2>
+            <p>Energy track, SeaPattern's hydrokinetic challenge. 107 Swedish plants screened, 8 tailwaters worth a field day, and a research agent that brought Olidan back into play.</p>
+            <span class="more">Read the story, demo and results →</span>
+          </div>
+        </a>
+        <a class="entry" data-type="writing" href="https://mamasbrain8.substack.com/p/saturns-children-why-security-and" target="_blank" rel="noopener">
+          <div class="noimg" aria-hidden="true">Essay</div>
+          <div>
+            <div class="meta"><span class="type writing">Writing · Substack</span><time datetime="2026-11">Nov 2026</time></div>
+            <h2>Saturn's Children: why security and local models are the key</h2>
+            <p>The remora, the octopus and Metis.</p>
+            <span class="more">Read on Substack ↗</span>
+          </div>
+        </a>
+        <a class="entry" data-type="writing" href="https://mamasbrain8.substack.com/p/vision-mission-and-values" target="_blank" rel="noopener">
+          <div class="noimg" aria-hidden="true">Essay</div>
+          <div>
+            <div class="meta"><span class="type writing">Writing · Substack</span><time datetime="2026-10">Oct 2026</time></div>
+            <h2>Vision, mission and values</h2>
+            <p>Coherent and sustainable workflows that mix machines and humans.</p>
+            <span class="more">Read on Substack ↗</span>
+          </div>
+        </a>
+        <a class="entry" data-type="writing" href="https://mamasbrain8.substack.com/p/the-illusion-of-optimization" target="_blank" rel="noopener">
+          <div class="noimg" aria-hidden="true">Essay</div>
+          <div>
+            <div class="meta"><span class="type writing">Writing · Substack</span><time datetime="2026-10">Oct 2026</time></div>
+            <h2>The Illusion of Optimization</h2>
+            <p>The lake, the watershed, the wave.</p>
+            <span class="more">Read on Substack ↗</span>
+          </div>
+        </a>
+      </div>
+      <p class="empty" id="empty" hidden>Nothing here yet. More soon.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/mb/mama-s-brain-wordmark-cream.svg" alt="Mama's Brain" width="59" height="30">
+    <nav aria-label="Footer">
+      <a href="news.html">News &amp; events</a>
+      <a href="https://slaides.app" target="_blank" rel="noopener">slaides.app</a>
+      <a href="https://mamasbrain8.substack.com" target="_blank" rel="noopener">Substack</a>
+      <a href="https://www.linkedin.com/company/mamasbrain-solutions/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:msanchisagudo@gmail.com">Contact</a>
+    </nav>
+    <span>© 2026 Mama's Brain · Stockholm</span>
+  </div>
+</footer>
+
+<script src="site.js?v=3" defer></script>
+</body>
+</html>
