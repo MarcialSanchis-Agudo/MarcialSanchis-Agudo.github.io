@@ -29,7 +29,7 @@
 html{
   scroll-behavior:smooth;
   background-color:var(--space);
-  background-image:linear-gradient(rgba(9,9,11,.72),rgba(9,9,11,.72)),url(assets/flow_bg.svg?v=4);
+  background-image:linear-gradient(rgba(9,9,11,.86),rgba(9,9,11,.86)),url(assets/flow_bg.svg?v=4);
   background-repeat:no-repeat;
   background-position:center top;
   background-size:cover;
