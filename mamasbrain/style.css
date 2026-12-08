@@ -236,6 +236,13 @@ footer a:hover{color:var(--fg)}
   .op .res{opacity:1}
 }
 
+/* Solutions built on EasyPlotter */
+.solutions{margin-top:64px}
+.sol-head h3{font-size:1.6rem;margin:14px 0 10px}
+.sol-head p{max-width:64ch;color:var(--body)}
+.solutions .cards{grid-template-columns:repeat(3,1fr)}
+.card.next{border-style:dashed}
+
 /* News & events */
 .section-row{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
