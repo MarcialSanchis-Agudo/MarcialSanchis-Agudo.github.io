@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marcialsanchis-agudo.github.io/sitemap.xml
